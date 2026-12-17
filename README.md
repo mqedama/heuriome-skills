@@ -21,7 +21,7 @@ node find.mjs en "review a code diff"
 
 Open the returned path and read the examples in references/cases.md. Try asking your assistant to use the skill with a fictional diff that contains both whitespace changes and a changed comparison operator. Check that the operator change gets a human review.
 
-A match is a suggestion. For clarify, choose a goal first. For no_match, browse the table or rephrase. The matcher uses local phrases and can miss paraphrases. The catalog contains SHA-256 digests for checking file integrity. Source links identify the intended site pages and may be unavailable during preview.
+A match is a suggestion. For clarify, choose a goal first. For no_match, browse the table or rephrase. The matcher uses local phrases and can miss paraphrases. The catalog contains SHA-256 digests for checking file integrity. Source links identify the intended site pages on qedama.com.
 
 ## Try the optional decision engine
 
@@ -33,6 +33,6 @@ node ../heuriome/cli.mjs skills/en/qedama-invoice-followup/references/heuriome.j
 
 Expect stop. This example supplies no original source bytes, so sourceChecked is false. The skill only drafts guidance. It cannot send a message, issue an invoice or authorize a charge.
 
-Collection 0.1.0 preview · Four skills at 0.2.3 · Draft record format 0.1.0
+Collection 0.1.0 · Four skills at 0.2.3 · Draft record format 0.1.0
 
 [Platform guide](INTEGRATIONS.md) · [Benchmark](BENCHMARK.md) · [Changes](CHANGELOG.md) · [Contribute](CONTRIBUTING.md) · [Licensing and attribution](LICENSING.md)
