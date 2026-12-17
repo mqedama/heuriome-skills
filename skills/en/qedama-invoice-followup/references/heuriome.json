@@ -1,0 +1,31 @@
+{
+  "spec": "0.1.0",
+  "id": "qedama-invoice-followup",
+  "version": "0.2.3",
+  "language": "en",
+  "authority": "advice-only",
+  "author": "Mohammed Qedama",
+  "source": {
+    "kind": "project",
+    "uri": "https://qedama.com/en/projects/fawateery-sami/",
+    "sha256": "408db784943bfd5e20641f39bbdedc78e07f6f6583f85f07d91d07d5bc5b32bf",
+    "scope": "localized-project-json"
+  },
+  "context": "At Fawateery, a simple problem could take days of messages. Sami taught me to give the client a clear next step and the freelancer a clear stopping point.",
+  "interpretation": "editorial-inference",
+  "tradeoff": "Preventing a second charge comes before collecting sooner.",
+  "boundary": "Draft only. Do not access accounts, send messages, issue invoices or transact. Never request card numbers, verification codes or passwords. Ask only for missing non-sensitive status information.",
+  "checks": [
+    {
+      "fact": "noPossibleDebit",
+      "question": "Have a debit and any pending attempt been ruled out?",
+      "stop": "Pause reminders. If uncertain, ask for reconciliation through the official channel."
+    },
+    {
+      "fact": "confirmedDecline",
+      "question": "Is the decline final and documented?",
+      "stop": "Check the latest reliable status before suggesting a cause."
+    }
+  ],
+  "recommend": "Draft one blameless next step supported by the platform message. Leave it unsent."
+}

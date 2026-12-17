@@ -1,0 +1,11 @@
+{
+  "name": "heuriome-skills",
+  "description": "Versioned agent skills drawn from real experiences, with evidence, limits and reproducible tests.",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "author": "Mohammed Qedama <m@qedama.com>",
+  "license": "SEE LICENSE IN LICENSING.md",
+  "engines": {"node": ">=22"},
+  "scripts": {"test": "node --test test.mjs", "benchmark": "node benchmark.mjs"}
+}

@@ -1,0 +1,31 @@
+{
+  "spec": "0.1.0",
+  "id": "qedama-trace-latency",
+  "version": "0.2.3",
+  "language": "en",
+  "authority": "advice-only",
+  "author": "Mohammed Qedama",
+  "source": {
+    "kind": "experience",
+    "uri": "https://qedama.com/en/blog/laravel-scaling/",
+    "sha256": "3c182eb0a8b941c3dacc5e6ee1e55579b573a0c63e75eec21609995341a1bb5c",
+    "scope": "original-body"
+  },
+  "context": "Our servers had their feet up and the system still fell over when notifications went out. I kept asking why we were fetching a user in a step meant to hand a job to a queue.",
+  "interpretation": "editorial-inference",
+  "tradeoff": "Find the expensive step before buying more capacity.",
+  "boundary": "Ask for the smallest missing measurement before deciding the cause. Never change production, bypass or defer authentication or authorisation, or promise a savings percentage.",
+  "checks": [
+    {
+      "fact": "safeToDefer",
+      "question": "Can this work wait without compromising validation, permissions or correctness?",
+      "stop": "Keep mandatory checks in the request and look for another cost."
+    },
+    {
+      "fact": "measuredBottleneck",
+      "question": "Do measurements show this work delays the handoff?",
+      "stop": "Request a timing breakdown before moving work."
+    }
+  ],
+  "recommend": "Design a small comparison of handoff time, queue lag and correctness."
+}

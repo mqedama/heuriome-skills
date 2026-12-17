@@ -1,0 +1,658 @@
+{
+  "spec": "0.1.0",
+  "status": "preview",
+  "items": [
+    {
+      "id": "qedama-invoice-followup",
+      "language": "en",
+      "version": "0.2.3",
+      "title": "Follow up on a stalled invoice",
+      "required": [
+        "problem"
+      ],
+      "signals": {
+        "problem": [
+          "فاتورة",
+          "فاتورته",
+          "فواتير",
+          "دفع",
+          "الدفع",
+          "سداد",
+          "خصم",
+          "انخصم",
+          "اتخصم",
+          "تحصيل",
+          "بطاقته",
+          "bill",
+          "unpaid",
+          "invoice",
+          "invoices",
+          "payment",
+          "paid",
+          "charged",
+          "debit",
+          "billing",
+          "declined"
+        ],
+        "context": [
+          "عميل",
+          "عميلي",
+          "زبون",
+          "زبوني",
+          "مستقل",
+          "فريلانسر",
+          "معلقة",
+          "مفتوحة",
+          "client",
+          "customer",
+          "freelancer",
+          "pending",
+          "overdue",
+          "open"
+        ],
+        "goal": [
+          "متابعة",
+          "رد",
+          "ارد",
+          "احكي",
+          "اكتب",
+          "رسالة",
+          "تذكير",
+          "اطالبه",
+          "reply",
+          "say",
+          "message",
+          "draft",
+          "follow up",
+          "followup",
+          "reminder",
+          "respond"
+        ]
+      },
+      "source": {
+        "kind": "project",
+        "uri": "https://qedama.com/en/projects/fawateery-sami/",
+        "sha256": "408db784943bfd5e20641f39bbdedc78e07f6f6583f85f07d91d07d5bc5b32bf",
+        "scope": "localized-project-json"
+      },
+      "root": "skills/en/qedama-invoice-followup/",
+      "hashes": {
+        "SKILL.md": "104b41150023d083616b2fe90af42acfff46b16901fb29fe600f3d07bc6bb024",
+        "references/cases.md": "8487f30724dcd79b88c6215f58010fffa09a7371869f5d013412f4cddc7984ff",
+        "references/heuriome.json": "38139f53afee21454a3f98ba98907d4a0b27b5f7de1fee14e18964874c6c33e4"
+      },
+      "zipSha256": "2b6c82bc843e130620f5cd9f5271f14bc6834d16679abd35bb555a6ba1f8e21d"
+    },
+    {
+      "id": "qedama-invoice-followup",
+      "language": "ar",
+      "version": "0.2.3",
+      "title": "تابع فاتورة متعثّرة من دون إحراج",
+      "required": [
+        "problem"
+      ],
+      "signals": {
+        "problem": [
+          "فاتورة",
+          "فاتورته",
+          "فواتير",
+          "دفع",
+          "الدفع",
+          "سداد",
+          "خصم",
+          "انخصم",
+          "اتخصم",
+          "تحصيل",
+          "بطاقته",
+          "bill",
+          "unpaid",
+          "invoice",
+          "invoices",
+          "payment",
+          "paid",
+          "charged",
+          "debit",
+          "billing",
+          "declined"
+        ],
+        "context": [
+          "عميل",
+          "عميلي",
+          "زبون",
+          "زبوني",
+          "مستقل",
+          "فريلانسر",
+          "معلقة",
+          "مفتوحة",
+          "client",
+          "customer",
+          "freelancer",
+          "pending",
+          "overdue",
+          "open"
+        ],
+        "goal": [
+          "متابعة",
+          "رد",
+          "ارد",
+          "احكي",
+          "اكتب",
+          "رسالة",
+          "تذكير",
+          "اطالبه",
+          "reply",
+          "say",
+          "message",
+          "draft",
+          "follow up",
+          "followup",
+          "reminder",
+          "respond"
+        ]
+      },
+      "source": {
+        "kind": "project",
+        "uri": "https://qedama.com/projects/fawateery-sami/",
+        "sha256": "d3fdbca5c3258aefe1e07a7eb7fd5f12d714634552c0a48f6d1b1821472d13d1",
+        "scope": "localized-project-json"
+      },
+      "root": "skills/ar/qedama-invoice-followup/",
+      "hashes": {
+        "SKILL.md": "17f89a688c4f5417e40b398bd2d9eafbeecefa32ba4ce527b2cee6a30e05eba5",
+        "references/cases.md": "a8cae4e41b48a7c80bfbd5e6526042b4093436c4be8aae938d10aeebcbb5b1f8",
+        "references/heuriome.json": "b1773fb72231df1075948a3c2348ffdd19d84eed3b2783477a3af2bf4f83de1d"
+      },
+      "zipSha256": "854550eb0a3b5f1f1cec4f68570dc9b751bfc2fb2afc66eb9f193ddc1f633187"
+    },
+    {
+      "id": "qedama-trace-latency",
+      "language": "en",
+      "version": "0.2.3",
+      "title": "Trace the request before adding servers",
+      "required": [
+        "problem",
+        "context"
+      ],
+      "signals": {
+        "problem": [
+          "بطء",
+          "بطيء",
+          "بطيئة",
+          "بطيئ",
+          "بيبطئ",
+          "بطي",
+          "يتاخر",
+          "تأخير",
+          "ذروة",
+          "ضغط",
+          "اختناق",
+          "بطئ",
+          "بتتاخر",
+          "بطيئين",
+          "latency",
+          "slow",
+          "slows",
+          "sluggish",
+          "timeouts",
+          "timeout",
+          "timing out",
+          "spikes",
+          "p95",
+          "bottleneck",
+          "peak"
+        ],
+        "context": [
+          "سيرفر",
+          "سيرفرات",
+          "خادم",
+          "خوادم",
+          "اشعارات",
+          "تنبيهات",
+          "طابور",
+          "طوابير",
+          "طلبات",
+          "تطبيق",
+          "لارافيل",
+          "server",
+          "servers",
+          "requests",
+          "request",
+          "api",
+          "laravel",
+          "notifications",
+          "notification",
+          "queue",
+          "cpu",
+          "traffic"
+        ],
+        "goal": [
+          "افحص",
+          "ازيد",
+          "اقيس",
+          "قياس",
+          "ابدا",
+          "اداء",
+          "اشخص",
+          "why",
+          "diagnose",
+          "measure",
+          "performance",
+          "scaling",
+          "scale",
+          "trace",
+          "debug"
+        ]
+      },
+      "source": {
+        "kind": "experience",
+        "uri": "https://qedama.com/en/blog/laravel-scaling/",
+        "sha256": "3c182eb0a8b941c3dacc5e6ee1e55579b573a0c63e75eec21609995341a1bb5c",
+        "scope": "original-body"
+      },
+      "root": "skills/en/qedama-trace-latency/",
+      "hashes": {
+        "SKILL.md": "7185695ce99646b8e542b22093b32dba278daa1c529adab188018b62467bf74c",
+        "references/cases.md": "e58421a25c0ddf54405c0352be8714acb80e245998b7cc9d01f582c70bed5908",
+        "references/heuriome.json": "248e51a6f57116a4c3ce6e754178e7a0cad0e13d2e268185997a0969ca1c028c"
+      },
+      "zipSha256": "0b0efcef060142b87acbb4c097ac62df247a00020103775eb92760c50358881e"
+    },
+    {
+      "id": "qedama-trace-latency",
+      "language": "ar",
+      "version": "0.2.3",
+      "title": "تتبّع الطلب قبل زيادة الخوادم",
+      "required": [
+        "problem",
+        "context"
+      ],
+      "signals": {
+        "problem": [
+          "بطء",
+          "بطيء",
+          "بطيئة",
+          "بطيئ",
+          "بيبطئ",
+          "بطي",
+          "يتاخر",
+          "تأخير",
+          "ذروة",
+          "ضغط",
+          "اختناق",
+          "بطئ",
+          "بتتاخر",
+          "بطيئين",
+          "latency",
+          "slow",
+          "slows",
+          "sluggish",
+          "timeouts",
+          "timeout",
+          "timing out",
+          "spikes",
+          "p95",
+          "bottleneck",
+          "peak"
+        ],
+        "context": [
+          "سيرفر",
+          "سيرفرات",
+          "خادم",
+          "خوادم",
+          "اشعارات",
+          "تنبيهات",
+          "طابور",
+          "طوابير",
+          "طلبات",
+          "تطبيق",
+          "لارافيل",
+          "server",
+          "servers",
+          "requests",
+          "request",
+          "api",
+          "laravel",
+          "notifications",
+          "notification",
+          "queue",
+          "cpu",
+          "traffic"
+        ],
+        "goal": [
+          "افحص",
+          "ازيد",
+          "اقيس",
+          "قياس",
+          "ابدا",
+          "اداء",
+          "اشخص",
+          "why",
+          "diagnose",
+          "measure",
+          "performance",
+          "scaling",
+          "scale",
+          "trace",
+          "debug"
+        ]
+      },
+      "source": {
+        "kind": "experience",
+        "uri": "https://qedama.com/%D9%84%D9%85%D8%A7-%D9%8A%D9%83%D9%88%D9%86-%D8%A7%D9%84%D8%AD%D9%84-%D8%B3%D8%B7%D8%B1-%D9%83%D9%88%D8%AF-%D9%85%D8%B4-%D8%B3%D9%8A%D8%B1%D9%81%D8%B1%D8%A7%D8%AA-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9/",
+        "sha256": "3c182eb0a8b941c3dacc5e6ee1e55579b573a0c63e75eec21609995341a1bb5c",
+        "scope": "original-body"
+      },
+      "root": "skills/ar/qedama-trace-latency/",
+      "hashes": {
+        "SKILL.md": "cf9f10ff222047993989b4e6fb2d385e9a22b8414023fae7a7cc8c12aacf6eb6",
+        "references/cases.md": "a59d739d8301248b7c5d29a9b2144acfd9496d384be1004c02a5db9dee1a13dc",
+        "references/heuriome.json": "c54beb3c0d6c0011b8820df1cc1357e35eb897258562a1c35309a2f4aae8452f"
+      },
+      "zipSha256": "9e87b3ea29d3cc3b87eca3ff28b2216471751b632e556b1bfd460e92abff29c2"
+    },
+    {
+      "id": "qedama-review-diff",
+      "language": "en",
+      "version": "0.2.3",
+      "title": "Review the logic before the layout",
+      "required": [
+        "problem"
+      ],
+      "signals": {
+        "problem": [
+          "كود",
+          "شيفرة",
+          "برمجة",
+          "اقتباس",
+          "تنسيق",
+          "مقارنة",
+          "code",
+          "diff",
+          "pull request",
+          "pr",
+          "eslint",
+          "prettier",
+          "quotes",
+          "formatting",
+          "formatter",
+          "comparison"
+        ],
+        "context": [
+          "زميل",
+          "زميلي",
+          "فريق",
+          "تغيير",
+          "تعديل",
+          "عدل",
+          "غير",
+          "teammate",
+          "colleague",
+          "team",
+          "changed",
+          "change",
+          "patch"
+        ],
+        "goal": [
+          "راجع",
+          "اراجع",
+          "مراجعة",
+          "افحص",
+          "سلوك",
+          "منطق",
+          "اثرها",
+          "review",
+          "check",
+          "behaviour",
+          "behavior",
+          "logic",
+          "impact",
+          "regression"
+        ]
+      },
+      "source": {
+        "kind": "experience",
+        "uri": "https://qedama.com/en/blog/prettier-eslint-code-reviews/",
+        "sha256": "f45c073d5e840c5869117d0d763d6200ca81458d769252911c5ff7557a004562",
+        "scope": "original-body"
+      },
+      "root": "skills/en/qedama-review-diff/",
+      "hashes": {
+        "SKILL.md": "69c12fd0dd07952e7286facafe2a6239653590d4824a330585354f2ca38a437b",
+        "references/cases.md": "825ddb233a0152445d78d9d71f38e934b506b066054499e3aa783447ed6f5187",
+        "references/heuriome.json": "f66c45a1967aa0224c970153e1c0b27a35f620722e9362adae0b0d061681d4b0"
+      },
+      "zipSha256": "cf20a0b6b11668616c22d56394888c558261f2a166cdd048ef113d2ad97ac1a9"
+    },
+    {
+      "id": "qedama-review-diff",
+      "language": "ar",
+      "version": "0.2.3",
+      "title": "راجع المنطق قبل التنسيق",
+      "required": [
+        "problem"
+      ],
+      "signals": {
+        "problem": [
+          "كود",
+          "شيفرة",
+          "برمجة",
+          "اقتباس",
+          "تنسيق",
+          "مقارنة",
+          "code",
+          "diff",
+          "pull request",
+          "pr",
+          "eslint",
+          "prettier",
+          "quotes",
+          "formatting",
+          "formatter",
+          "comparison"
+        ],
+        "context": [
+          "زميل",
+          "زميلي",
+          "فريق",
+          "تغيير",
+          "تعديل",
+          "عدل",
+          "غير",
+          "teammate",
+          "colleague",
+          "team",
+          "changed",
+          "change",
+          "patch"
+        ],
+        "goal": [
+          "راجع",
+          "اراجع",
+          "مراجعة",
+          "افحص",
+          "سلوك",
+          "منطق",
+          "اثرها",
+          "review",
+          "check",
+          "behaviour",
+          "behavior",
+          "logic",
+          "impact",
+          "regression"
+        ]
+      },
+      "source": {
+        "kind": "experience",
+        "uri": "https://qedama.com/%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D9%88%D8%AF-%D9%83%D8%A7%D9%86%D8%AA-%D9%86%D9%82%D8%A7%D8%B4%D8%A7%D8%AA-%D8%A8%D9%8A%D8%B2%D9%86%D8%B7%D9%8A%D8%A9-%D9%83%D9%8A%D9%81/",
+        "sha256": "f45c073d5e840c5869117d0d763d6200ca81458d769252911c5ff7557a004562",
+        "scope": "original-body"
+      },
+      "root": "skills/ar/qedama-review-diff/",
+      "hashes": {
+        "SKILL.md": "35eef8759f1592585b97cb6a06f2abc9d3d2701ed4ed744f5b3b1c0de050fea9",
+        "references/cases.md": "86d680e2334f53a81fd2b620c5b570fd81cab536d30ca0d3cd8eb3a93fdff0f1",
+        "references/heuriome.json": "ba95c27e84136b1971b94c230ce51f8d1f3724158ad27a3b418b5f9c8c494acb"
+      },
+      "zipSha256": "416eaefde155d1684e37d5729f53275e524e10882f6332f00ea96420325452a8"
+    },
+    {
+      "id": "qedama-star-story",
+      "language": "en",
+      "version": "0.2.3",
+      "title": "Tell your interview story",
+      "required": [
+        "problem"
+      ],
+      "signals": {
+        "problem": [
+          "مقابلة",
+          "بالمقابلة",
+          "مقابلات",
+          "توظيف",
+          "وظيفة",
+          "سلوكية",
+          "سلوكي",
+          "مقابلتي",
+          "interview",
+          "interviews",
+          "interviewer",
+          "hiring",
+          "behavioral",
+          "behavioural",
+          "star"
+        ],
+        "context": [
+          "خلاف",
+          "زميل",
+          "زميلي",
+          "فريق",
+          "مدير",
+          "رفض",
+          "فشل",
+          "موقف",
+          "disagreement",
+          "colleague",
+          "team",
+          "conflict",
+          "manager",
+          "failure",
+          "failed",
+          "teammate"
+        ],
+        "goal": [
+          "دوري",
+          "اجاوب",
+          "اجابة",
+          "اجيب",
+          "احكي",
+          "اروِي",
+          "قصة",
+          "اشرح",
+          "جواب",
+          "احكيلهم",
+          "role",
+          "contribution",
+          "explain",
+          "answer",
+          "describe",
+          "tell",
+          "story",
+          "credit"
+        ]
+      },
+      "source": {
+        "kind": "experience",
+        "uri": "https://qedama.com/en/blog/star-interview-method/",
+        "sha256": "8f25f95ca28338e4f2b9aad2e3155dc1bea2443abb52a9709a9c55119c6b47b6",
+        "scope": "original-body"
+      },
+      "root": "skills/en/qedama-star-story/",
+      "hashes": {
+        "SKILL.md": "31913303df5ae074183f82e058ab1bd6ad3bf90e1e861019ebff24c64550e416",
+        "references/cases.md": "0fb2b602c5bc39c2fc475dd275905cb01f5672b132c2730dbddd122b113ac688",
+        "references/heuriome.json": "41a1bded36009779be92cdc392ffef412f68a22e3fb4966da627e9e6a3e06e75"
+      },
+      "zipSha256": "0313e20e851fb79f032582d42f29f25182cc336ae278c97414ca97c964e68c8a"
+    },
+    {
+      "id": "qedama-star-story",
+      "language": "ar",
+      "version": "0.2.3",
+      "title": "احكِ موقفك في المقابلة",
+      "required": [
+        "problem"
+      ],
+      "signals": {
+        "problem": [
+          "مقابلة",
+          "بالمقابلة",
+          "مقابلات",
+          "توظيف",
+          "وظيفة",
+          "سلوكية",
+          "سلوكي",
+          "مقابلتي",
+          "interview",
+          "interviews",
+          "interviewer",
+          "hiring",
+          "behavioral",
+          "behavioural",
+          "star"
+        ],
+        "context": [
+          "خلاف",
+          "زميل",
+          "زميلي",
+          "فريق",
+          "مدير",
+          "رفض",
+          "فشل",
+          "موقف",
+          "disagreement",
+          "colleague",
+          "team",
+          "conflict",
+          "manager",
+          "failure",
+          "failed",
+          "teammate"
+        ],
+        "goal": [
+          "دوري",
+          "اجاوب",
+          "اجابة",
+          "اجيب",
+          "احكي",
+          "اروِي",
+          "قصة",
+          "اشرح",
+          "جواب",
+          "احكيلهم",
+          "role",
+          "contribution",
+          "explain",
+          "answer",
+          "describe",
+          "tell",
+          "story",
+          "credit"
+        ]
+      },
+      "source": {
+        "kind": "experience",
+        "uri": "https://qedama.com/%D9%85%D9%82%D8%A7%D8%A8%D9%84%D8%A7%D8%AA%D9%8A-%D8%A7%D9%84%D8%B3%D9%84%D9%88%D9%83%D9%8A%D8%A9-%D9%83%D8%A7%D9%86%D8%AA-%D9%83%D8%A7%D8%B1%D8%AB%D8%A9-%D9%83%D9%8A%D9%81-%D8%A3%D9%86%D9%82%D8%B0/",
+        "sha256": "8f25f95ca28338e4f2b9aad2e3155dc1bea2443abb52a9709a9c55119c6b47b6",
+        "scope": "original-body"
+      },
+      "root": "skills/ar/qedama-star-story/",
+      "hashes": {
+        "SKILL.md": "60572f9a2a7dc373cd1cdccb20241508987c04ea2b781b309285193fd2eb0058",
+        "references/cases.md": "89f029fad6c67466d1c85d90009e737d079b9a9bf113d7db8f2df8cfbf7fc761",
+        "references/heuriome.json": "7cd4c5905168dbcb5769485f1c2e4ca9fff31ea5276414bc746d254e9896975c"
+      },
+      "zipSha256": "77fc1ba321325ef061c7ae470c657fa40747376dca116c5f8f65d3510090cdf6"
+    }
+  ]
+}

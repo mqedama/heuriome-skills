@@ -1,0 +1,31 @@
+{
+  "spec": "0.1.0",
+  "id": "qedama-star-story",
+  "version": "0.2.3",
+  "language": "en",
+  "authority": "advice-only",
+  "author": "Mohammed Qedama",
+  "source": {
+    "kind": "experience",
+    "uri": "https://qedama.com/en/blog/star-interview-method/",
+    "sha256": "8f25f95ca28338e4f2b9aad2e3155dc1bea2443abb52a9709a9c55119c6b47b6",
+    "scope": "original-body"
+  },
+  "context": "I sailed through the coding questions. Then the hiring manager asked about a disagreement. I told her all about the libraries and my manager’s decision. I left out what I did.",
+  "interpretation": "editorial-inference",
+  "tradeoff": "Credit the team and make your own contribution visible, even in failure.",
+  "boundary": "If the individual action or result is missing, ask a targeted question before drafting a final answer. Decline invented accomplishments and suggest a truthful alternative.",
+  "checks": [
+    {
+      "fact": "ownAction",
+      "question": "Have you named an action you personally took?",
+      "stop": "Ask what the speaker did personally. Credit the manager for their decision."
+    },
+    {
+      "fact": "realOutcome",
+      "question": "Is the outcome grounded in the account?",
+      "stop": "Ask what happened. Never invent a win."
+    }
+  ],
+  "recommend": "Draft the situation, task, action and result, including team credit and the lesson."
+}

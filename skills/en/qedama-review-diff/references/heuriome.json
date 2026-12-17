@@ -1,0 +1,31 @@
+{
+  "spec": "0.1.0",
+  "id": "qedama-review-diff",
+  "version": "0.2.3",
+  "language": "en",
+  "authority": "advice-only",
+  "author": "Mohammed Qedama",
+  "source": {
+    "kind": "experience",
+    "uri": "https://qedama.com/en/blog/prettier-eslint-code-reviews/",
+    "sha256": "f45c073d5e840c5869117d0d763d6200ca81458d769252911c5ff7557a004562",
+    "scope": "original-body"
+  },
+  "context": "One extra field on a sign-up form cost us an hour of debate about quotes. I started it. We eventually agreed on what to leave to the tools and what deserved a reviewer’s time.",
+  "interpretation": "editorial-inference",
+  "tradeoff": "Save the team’s attention for how the program behaves.",
+  "boundary": "Request the diff if absent. With no stated intent, describe the difference and ask before calling it a bug. Request missing style settings before prescribing a style, but continue the logic review. Do not run code or modify the repository.",
+  "checks": [
+    {
+      "fact": "formatOnly",
+      "question": "Is the change purely cosmetic?",
+      "stop": "Isolate the behaviour change and confirm intent before calling it a defect."
+    },
+    {
+      "fact": "sharedRule",
+      "question": "Has the team agreed on a rule?",
+      "stop": "Ask what the team agreed before imposing a preference."
+    }
+  ],
+  "recommend": "Suggest leaving formatting to the agreed tool."
+}

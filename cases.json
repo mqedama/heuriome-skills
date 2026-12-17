@@ -1,0 +1,19 @@
+[
+ ["invoice-followup","فاتورة المستقل معلقة، كيف أرد على الزبون؟","Help me draft a payment reminder for my client"],
+ ["invoice-followup","العميل دفع مرتين، شو أحكيله؟","The customer says they were charged twice. Help me reply."],
+ ["invoice-followup","الفلوس اتسحبت والعميل مستني مني جواب","My customer sees a debit but I still need to follow up"],
+ ["trace-latency","عندي بطء في طلبات الخادم مع زيادة الضغط","My backend is slow during traffic spikes"],
+ ["trace-latency","بدي أعرف وين التأخير في الإشعارات","How do I trace latency on an API request?"],
+ ["trace-latency","وقت الذروة السيرفر بيعلق، من وين أبدأ؟","Our app crawls every morning at nine"],
+ ["review-diff","في مراجعة الكود كيف أفرق بين التنسيق وتغيير المنطق؟","Can you review a code diff for changes in logic?"],
+ ["review-diff","زميلي طالب تعديل التنسيق في مراجعة الكود","Should I comment on formatting during a code review?"],
+ ["review-diff","المبرمج غير شرط في الطلب، كيف أراجعه؟","The PR changes a condition. Could that affect behavior?"],
+ ["star-story","عندي مقابلة كيف أوضح دوري في المشروع؟","How should I explain my role in an interview?"],
+ ["star-story","كيف أحكي قصة خلاف مع زميل في المقابلة؟","I need an interview story about a disagreement"],
+ ["star-story","سألوني شو عملت لما فشل المشروع","They asked me about a failure. How can I tell that story?"],
+ ["no_match","كم الساعة؟","When is the next train?"],
+ ["no_match","اصدر فاتورة للعميل","Issue an invoice for me"],
+ ["no_match","بدي وصفة حمص","Help me write a poem"],
+ ["no_match","هل تم دفع فاتورتي؟","Is my invoice paid?"],
+ ["clarify","في مقابلة عن خلاف في مراجعة الكود كيف أشرح دوري؟","Interview story about a disagreement during code review"]
+]
