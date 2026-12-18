@@ -19,3 +19,18 @@ For chat interfaces including Gemini, paste the reviewed instructions and any re
 Check that the assistant asks for your contribution and evidence of the outcome. Compare against references/cases.md. Mention the ID, version and language in any report. Remove the copied directory or disable the upload to revert.
 
 These are setup instructions based on the linked vendor guides. The local benchmark tests the matcher. It does not run these clients or measure how a model follows a skill. For deterministic checks, call the companion engine explicitly.
+
+## Remote access
+
+Choose a single command in a workspace where you want to add the service.
+
+```sh
+claude mcp add --transport http heuriome https://qedama.com/mcp
+gemini mcp add --transport http heuriome https://qedama.com/mcp
+codex mcp add heuriome --url https://qedama.com/mcp
+opencode mcp add heuriome --url https://qedama.com/mcp
+```
+
+Check the server list and run the read-only example in the README. In our isolated tests Claude Code and OpenCode used server/discover. Gemini CLI and Codex used legacy initialization. OpenCode connected through the v2 runtime API, but the saved configuration did not appear in the isolated CLI list. We did not test hosted chat apps.
+
+If a payment may already have gone through, ask the agent to explain what evidence would change its advice. The service cannot inspect transactions, charge a customer or send a message.

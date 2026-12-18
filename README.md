@@ -4,6 +4,18 @@
 
 I’m Mohammed Qedama. These skills grew out of writing about my work and the choices I faced. Each one includes a practical task, a counterexample, a source and a decision record. You can read one with a teammate or give it to an agent.
 
+## Connect an agent
+
+Use [Heuriome on the official MCP Registry](https://registry.modelcontextprotocol.io/?q=com.qedama%2Fheuriome) or add `https://qedama.com/mcp` as a Streamable HTTP server. The public service offers read-only guidance in English and Arabic. It needs no key. Keep personal details, client names and private code out of requests.
+
+With Node.js 22 or later, run `node mcp-check.mjs` to discover the service and verify the four tools. Add `--example` to read a public invoice follow-up skill, fetch its source and check its revision. Both commands contact qedama.com. The offline tests and benchmarks remain independent.
+
+- Use `discover_skill` with a short anonymized goal. Ask for clarification when several skills fit.
+- Use `read_skill` for the procedure and its limits, then `read_source` to check the original account.
+- Save the revision and use `check_update` before reusing an older copy.
+
+[Client setup](https://qedama.com/en/agents/) · [Arabic guide](https://qedama.com/agents/) · [Privacy](https://qedama.com/en/privacy-policy/)
+
 | Situation | English | Arabic | Boundary |
 |---|---|---|---|
 | A payment appears to have failed | [Draft a follow-up](skills/en/qedama-invoice-followup/SKILL.md) | [Arabic](skills/ar/qedama-invoice-followup/SKILL.md) | A possible debit stops a retry suggestion |
