@@ -1,0 +1,31 @@
+{
+  "spec": "0.1.0",
+  "id": "qedama-recovery-drill",
+  "version": "0.1.0",
+  "language": "en",
+  "authority": "advice-only",
+  "author": "Mohammed Qedama",
+  "source": {
+    "kind": "experience",
+    "uri": "https://qedama.com/en/blog/pilot-light-cloud-disaster-recovery/",
+    "sha256": "32b0bef5594bc8622d2fbc99aa0802708e92aedf29499446b3b19cca27e3ccf1",
+    "scope": "original-body"
+  },
+  "context": "On an ordinary Tuesday morning, our entire cloud region went dark. Because of Terraform IaC, cross-region replicas and our Pilot Light drill, we came back in another region in under twenty minutes. An untested plan is just a wish.",
+  "interpretation": "editorial-inference",
+  "tradeoff": "Balance standby cost against tolerable downtime and data loss.",
+  "boundary": "Never modify live DNS, promote a production replica or apply Terraform to production. One past recovery cannot guarantee zero data loss without regular drills.",
+  "checks": [
+    {
+      "fact": "targets",
+      "question": "Are downtime and data-loss limits both defined?",
+      "stop": "Ask the service owners to define RTO and RPO before picking a strategy."
+    },
+    {
+      "fact": "drilled",
+      "question": "Did an isolated drill meet both targets including data validation and a tested return path?",
+      "stop": "Locate the missed target and compare restore and warm standby before acceptance."
+    }
+  ],
+  "recommend": "Record stage timings, replication lag and decision ownership. Propose another drill."
+}

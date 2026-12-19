@@ -653,6 +653,484 @@
         "references/heuriome.json": "81ab638132d3b8dce25678a9e7aca293d14ae35d95385ecb045d6011a1cb3aa4"
       },
       "zipSha256": "746754023191cb709acce76f553801c0032c78a7b7c91290fdfd4b6f42bbd226"
+    },
+    {
+      "id": "qedama-safe-retry",
+      "language": "en",
+      "version": "0.1.0",
+      "title": "Verify before retrying a timed-out request",
+      "required": [
+        "problem",
+        "context"
+      ],
+      "signals": {
+        "problem": [
+          "اعادة",
+          "اعيد",
+          "تكرار",
+          "مكرر",
+          "مكررة",
+          "مهلة",
+          "انقطع",
+          "مفتاح",
+          "عدم تكرار",
+          "idempotency",
+          "idempotent",
+          "retry",
+          "retrying",
+          "replay",
+          "timeout",
+          "timed out",
+          "duplicate",
+          "double charge"
+        ],
+        "context": [
+          "طلب",
+          "رد",
+          "بوابة",
+          "دفع",
+          "خصم",
+          "فاتورة",
+          "api",
+          "post",
+          "webhook",
+          "payment",
+          "charge",
+          "invoice",
+          "reply",
+          "response",
+          "gateway",
+          "redis",
+          "setnx"
+        ],
+        "goal": [
+          "امان",
+          "امن",
+          "مطابقة",
+          "اتاكد",
+          "اتحقق",
+          "خطة",
+          "safe",
+          "reconcile",
+          "verify",
+          "prevent",
+          "lock",
+          "guard",
+          "check"
+        ]
+      },
+      "source": {
+        "kind": "experience",
+        "uri": "https://qedama.com/en/blog/idempotency-keys-double-charges/",
+        "sha256": "f2b24143b5211ff078deddf6f86ee3624cdf43f2a4ee4c200d92c359bcd28976",
+        "scope": "original-body"
+      },
+      "root": "skills/en/qedama-safe-retry/",
+      "hashes": {
+        "SKILL.md": "d2f4b924d4837e4349ee7295e39b8df2bcafa923cf77e0a5963af7e24a49890d",
+        "references/cases.md": "7f990ca4f7dcdb9dc06fc7001fb26bab278afa0172bd9f26bdc39d5a6183957c",
+        "references/heuriome.json": "0ef7110b8dab7b30ef8fb7f370be795f89c1c35875a565493bf604929f093c56"
+      },
+      "zipSha256": "f75a786ccbcd6a76dd919460c31e4ebb64e096e2ae30fb35f6eda958e0d8c28e"
+    },
+    {
+      "id": "qedama-safe-retry",
+      "language": "ar",
+      "version": "0.1.0",
+      "title": "تحقّق قبل إعادة طلب انقطع ردّه",
+      "required": [
+        "problem",
+        "context"
+      ],
+      "signals": {
+        "problem": [
+          "اعادة",
+          "اعيد",
+          "تكرار",
+          "مكرر",
+          "مكررة",
+          "مهلة",
+          "انقطع",
+          "مفتاح",
+          "عدم تكرار",
+          "idempotency",
+          "idempotent",
+          "retry",
+          "retrying",
+          "replay",
+          "timeout",
+          "timed out",
+          "duplicate",
+          "double charge"
+        ],
+        "context": [
+          "طلب",
+          "رد",
+          "بوابة",
+          "دفع",
+          "خصم",
+          "فاتورة",
+          "api",
+          "post",
+          "webhook",
+          "payment",
+          "charge",
+          "invoice",
+          "reply",
+          "response",
+          "gateway",
+          "redis",
+          "setnx"
+        ],
+        "goal": [
+          "امان",
+          "امن",
+          "مطابقة",
+          "اتاكد",
+          "اتحقق",
+          "خطة",
+          "safe",
+          "reconcile",
+          "verify",
+          "prevent",
+          "lock",
+          "guard",
+          "check"
+        ]
+      },
+      "source": {
+        "kind": "experience",
+        "uri": "https://qedama.com/%D9%83%D8%A7%D9%86%D8%AA-%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%88%D9%84%D8%A9-%D9%83%D8%A7%D8%B1%D8%AB%D8%A9-%D9%83%D9%8A%D9%81-%D8%A3%D9%86%D9%82%D8%B0%D8%AA%D9%86%D8%A7/",
+        "sha256": "f2b24143b5211ff078deddf6f86ee3624cdf43f2a4ee4c200d92c359bcd28976",
+        "scope": "original-body"
+      },
+      "root": "skills/ar/qedama-safe-retry/",
+      "hashes": {
+        "SKILL.md": "3c1e7ed4d87809f6c87fc26a62dff57a331ba6988a495ba6b478e84a2d36dff6",
+        "references/cases.md": "bdf109ee5a8e96c32193cc91a530a4e37a86227145f6ec14cd64beabb7d26c52",
+        "references/heuriome.json": "b4ff8a830c52380764e0f8878f69d726310f97b18dcbc5a24ee53d0190de190d"
+      },
+      "zipSha256": "17c45a63872d8c1f9815c464464360135f88ba2c07c15aece6f0683ea7a1907a"
+    },
+    {
+      "id": "qedama-expand-contract",
+      "language": "en",
+      "version": "0.1.0",
+      "title": "Expand before you drop in database migrations",
+      "required": [
+        "problem",
+        "context"
+      ],
+      "signals": {
+        "problem": [
+          "ترحيل",
+          "عمود",
+          "اعمدة",
+          "مخطط",
+          "هيكل",
+          "حذف",
+          "نحذف",
+          "توسيع",
+          "تقليص",
+          "تعاقد",
+          "بدون توقف",
+          "migration",
+          "migrate",
+          "schema",
+          "column",
+          "columns",
+          "drop",
+          "backfill",
+          "expand",
+          "contract",
+          "alter table"
+        ],
+        "context": [
+          "قاعدة",
+          "جدول",
+          "بيانات",
+          "نسخ",
+          "تقرير",
+          "تقارير",
+          "مستخدمين",
+          "database",
+          "table",
+          "users",
+          "readers",
+          "writers",
+          "dual write",
+          "zero downtime",
+          "rollback",
+          "legacy"
+        ],
+        "goal": [
+          "امان",
+          "امن",
+          "خطة",
+          "متى",
+          "بدون توقف",
+          "safe",
+          "plan",
+          "when",
+          "retire",
+          "compatible",
+          "compatibility",
+          "reconcile"
+        ]
+      },
+      "source": {
+        "kind": "experience",
+        "uri": "https://qedama.com/en/blog/expand-contract-zero-downtime-migrations/",
+        "sha256": "89c00a908317db12987d26003a3ecb95a09b9e50504835381e4b1a956a3623c0",
+        "scope": "original-body"
+      },
+      "root": "skills/en/qedama-expand-contract/",
+      "hashes": {
+        "SKILL.md": "f8b19c88b5362d340194f0c889068380d46462961ac67202385c9936bf32a17b",
+        "references/cases.md": "b7b52e5a41ca7bf98c3966068d6c3ff9e5e093bcb248982dde9b2c3c4d7a8c18",
+        "references/heuriome.json": "91cdf6be91c91ba11d473c9d29c901a3e7f384966fc2f473159912e705238621"
+      },
+      "zipSha256": "4ff9ce901b60b31c95a8a22083df65a3ff1c6708c5b153ba0238c861b4569256"
+    },
+    {
+      "id": "qedama-expand-contract",
+      "language": "ar",
+      "version": "0.1.0",
+      "title": "وسّع قبل أن تحذف في ترحيل البيانات",
+      "required": [
+        "problem",
+        "context"
+      ],
+      "signals": {
+        "problem": [
+          "ترحيل",
+          "عمود",
+          "اعمدة",
+          "مخطط",
+          "هيكل",
+          "حذف",
+          "نحذف",
+          "توسيع",
+          "تقليص",
+          "تعاقد",
+          "بدون توقف",
+          "migration",
+          "migrate",
+          "schema",
+          "column",
+          "columns",
+          "drop",
+          "backfill",
+          "expand",
+          "contract",
+          "alter table"
+        ],
+        "context": [
+          "قاعدة",
+          "جدول",
+          "بيانات",
+          "نسخ",
+          "تقرير",
+          "تقارير",
+          "مستخدمين",
+          "database",
+          "table",
+          "users",
+          "readers",
+          "writers",
+          "dual write",
+          "zero downtime",
+          "rollback",
+          "legacy"
+        ],
+        "goal": [
+          "امان",
+          "امن",
+          "خطة",
+          "متى",
+          "بدون توقف",
+          "safe",
+          "plan",
+          "when",
+          "retire",
+          "compatible",
+          "compatibility",
+          "reconcile"
+        ]
+      },
+      "source": {
+        "kind": "experience",
+        "uri": "https://qedama.com/%D8%AA%D8%AD%D8%AF%D9%8A%D8%AB%D8%A7%D8%AA-%D9%82%D8%A7%D8%B9%D8%AF%D8%A9-%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A8%D8%AF%D9%88%D9%86-%D8%AA%D9%88%D9%82%D9%81-%D9%83%D9%8A%D9%81-%D8%A3/",
+        "sha256": "89c00a908317db12987d26003a3ecb95a09b9e50504835381e4b1a956a3623c0",
+        "scope": "original-body"
+      },
+      "root": "skills/ar/qedama-expand-contract/",
+      "hashes": {
+        "SKILL.md": "ba57292f6bca6996ce8d88edb1bc48ad82004c3cb925597f4d6d949614c10593",
+        "references/cases.md": "620c534b81cc54c7e9d0e62c5e8de039f2badb0815658abdd0320aa0da394aa8",
+        "references/heuriome.json": "4265f9edef94a8c516062b37d875451457736aaf62cd955c2b98defc79fc9df3"
+      },
+      "zipSha256": "a07081970f51fc22ff67741d8c72b907ae9dcf79af62eea05e85b518feb5b5ae"
+    },
+    {
+      "id": "qedama-recovery-drill",
+      "language": "en",
+      "version": "0.1.0",
+      "title": "Drill the recovery plan before an outage",
+      "required": [
+        "problem",
+        "context"
+      ],
+      "signals": {
+        "problem": [
+          "تعافي",
+          "كوارث",
+          "كارثة",
+          "انقطاع",
+          "انقطعت",
+          "انقطع",
+          "توقف",
+          "استعادة",
+          "تمرين",
+          "فشل",
+          "disaster",
+          "recovery",
+          "outage",
+          "failover",
+          "drill",
+          "backup",
+          "restore",
+          "rto",
+          "rpo"
+        ],
+        "context": [
+          "سحابة",
+          "سحابية",
+          "منطقة",
+          "ضوء مرشد",
+          "نسخة",
+          "نسخ احتياطي",
+          "تيرافورم",
+          "dns",
+          "rto",
+          "rpo",
+          "cloud",
+          "region",
+          "pilot light",
+          "warm standby",
+          "replica",
+          "terraform",
+          "rds",
+          "s3"
+        ],
+        "goal": [
+          "خطة",
+          "اختبار",
+          "جاهزية",
+          "تحقق",
+          "قياس",
+          "plan",
+          "test",
+          "verify",
+          "measure",
+          "readiness",
+          "target",
+          "targets"
+        ]
+      },
+      "source": {
+        "kind": "experience",
+        "uri": "https://qedama.com/en/blog/pilot-light-cloud-disaster-recovery/",
+        "sha256": "32b0bef5594bc8622d2fbc99aa0802708e92aedf29499446b3b19cca27e3ccf1",
+        "scope": "original-body"
+      },
+      "root": "skills/en/qedama-recovery-drill/",
+      "hashes": {
+        "SKILL.md": "14338b8c842bb5395419948d3929b6d0760fae26919eaff80b212311e7c30303",
+        "references/cases.md": "04f677915dc2d3cbb38b25251599fdbe2c072104a148214e05852a787dae9069",
+        "references/heuriome.json": "4f0d2ac737ef15f0de837e94a9aae33dbcc0fd9ba2e14eacee167d2a91525cbb"
+      },
+      "zipSha256": "fb1c9d7d8349b48bdc94539dd9e21b74a76494acb796f77c7bb021e7be10093c"
+    },
+    {
+      "id": "qedama-recovery-drill",
+      "language": "ar",
+      "version": "0.1.0",
+      "title": "اختبر خطة التعافي قبل أن تحتاجها",
+      "required": [
+        "problem",
+        "context"
+      ],
+      "signals": {
+        "problem": [
+          "تعافي",
+          "كوارث",
+          "كارثة",
+          "انقطاع",
+          "انقطعت",
+          "انقطع",
+          "توقف",
+          "استعادة",
+          "تمرين",
+          "فشل",
+          "disaster",
+          "recovery",
+          "outage",
+          "failover",
+          "drill",
+          "backup",
+          "restore",
+          "rto",
+          "rpo"
+        ],
+        "context": [
+          "سحابة",
+          "سحابية",
+          "منطقة",
+          "ضوء مرشد",
+          "نسخة",
+          "نسخ احتياطي",
+          "تيرافورم",
+          "dns",
+          "rto",
+          "rpo",
+          "cloud",
+          "region",
+          "pilot light",
+          "warm standby",
+          "replica",
+          "terraform",
+          "rds",
+          "s3"
+        ],
+        "goal": [
+          "خطة",
+          "اختبار",
+          "جاهزية",
+          "تحقق",
+          "قياس",
+          "plan",
+          "test",
+          "verify",
+          "measure",
+          "readiness",
+          "target",
+          "targets"
+        ]
+      },
+      "source": {
+        "kind": "experience",
+        "uri": "https://qedama.com/%D9%85%D9%86-%D8%A7%D9%84%D8%AA%D9%88%D9%82%D9%81-%D8%A7%D9%84%D8%AA%D8%A7%D9%85-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D9%86%D8%AC%D8%A7%D8%A9-%D9%83%D9%8A%D9%81-%D8%A3%D9%86%D9%82%D8%B0%D8%AA%D9%86%D8%A7/",
+        "sha256": "32b0bef5594bc8622d2fbc99aa0802708e92aedf29499446b3b19cca27e3ccf1",
+        "scope": "original-body"
+      },
+      "root": "skills/ar/qedama-recovery-drill/",
+      "hashes": {
+        "SKILL.md": "8dd53e850d6661784b74d7f16838781e9caf1a36855d3a02e84b1662195a05c2",
+        "references/cases.md": "35e3569f5e31cabebdd243fedb54449d916d8a772e0176c4a6eed6c23e2d1eb2",
+        "references/heuriome.json": "f90c0cdf6f29914a223a8527636fcb05a2fd36d8807c4e84acc6d7197382784d"
+      },
+      "zipSha256": "35976d508f4201b2de2ac59feaabcd5f2becc272c06eb97b998dd8a5ee9c37f8"
     }
   ]
 }

@@ -39,6 +39,9 @@ With Node.js 22 or later, run `node mcp-check.mjs` to discover the service and v
 | A request feels slow | [Trace latency](skills/en/qedama-trace-latency/SKILL.md) | [Arabic](skills/ar/qedama-trace-latency/SKILL.md) | Measure before moving work out of the request |
 | Styling overwhelms a review | [Review a diff](skills/en/qedama-review-diff/SKILL.md) | [Arabic](skills/ar/qedama-review-diff/SKILL.md) | Preserve changes in behavior for review |
 | An interview answer sounds generic | [Tell a STAR story](skills/en/qedama-star-story/SKILL.md) | [Arabic](skills/ar/qedama-star-story/SKILL.md) | Keep credit and outcomes accurate |
+| A sensitive API call timed out | [Verify before retrying](skills/en/qedama-safe-retry/SKILL.md) | [Arabic](skills/ar/qedama-safe-retry/SKILL.md) | Reconcile first; never reuse a key for different inputs |
+| A live schema needs a column split | [Expand before you drop](skills/en/qedama-expand-contract/SKILL.md) | [Arabic](skills/ar/qedama-expand-contract/SKILL.md) | Verify all writers and retire every legacy reader first |
+| A cloud region outage plan is untested | [Drill the recovery plan](skills/en/qedama-recovery-drill/SKILL.md) | [Arabic](skills/ar/qedama-recovery-drill/SKILL.md) | Define RTO/RPO and pass an isolated drill before sign-off |
 
 ## Find one locally
 
@@ -62,6 +65,6 @@ node ../heuriome/cli.mjs skills/en/qedama-invoice-followup/references/heuriome.j
 
 Expect stop. This example supplies no original source bytes, so sourceChecked is false. The skill only drafts guidance. It cannot send a message, issue an invoice or authorize a charge.
 
-Collection 0.2.1 · Four skills at 0.2.3 · Draft record format 0.1.0
+Collection 0.3.0 · Seven bilingual skills (4 at 0.2.4, 3 at 0.1.0) · Record format 0.1.0
 
 [Platform guide](INTEGRATIONS.md) · [Benchmark](BENCHMARK.md) · [Changes](CHANGELOG.md) · [Contribute](CONTRIBUTING.md) · [Licensing and attribution](LICENSING.md)

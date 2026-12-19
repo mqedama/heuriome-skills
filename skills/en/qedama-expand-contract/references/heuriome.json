@@ -1,0 +1,31 @@
+{
+  "spec": "0.1.0",
+  "id": "qedama-expand-contract",
+  "version": "0.1.0",
+  "language": "en",
+  "authority": "advice-only",
+  "author": "Mohammed Qedama",
+  "source": {
+    "kind": "experience",
+    "uri": "https://qedama.com/en/blog/expand-contract-zero-downtime-migrations/",
+    "sha256": "89c00a908317db12987d26003a3ecb95a09b9e50504835381e4b1a956a3623c0",
+    "scope": "original-body"
+  },
+  "context": "At 2 AM, our script to split a full_name column stalled mid-maintenance. We learned to separate adding, dual-writing and batched backfilling from ever dropping the old column.",
+  "interpretation": "editorial-inference",
+  "tradeoff": "Compatibility across releases outweighs saving a deployment.",
+  "boundary": "Never run SQL or drop a live column. Never assume splitting compound names on the first space works for every person. Defer contraction whenever writers or legacy readers are unverified.",
+  "checks": [
+    {
+      "fact": "dualWrite",
+      "question": "Have all writers been tested during coexistence?",
+      "stop": "Keep the old read path and identify writers bypassing synchronisation."
+    },
+    {
+      "fact": "retired",
+      "question": "Do records reconcile, with no legacy readers including reports and rollback builds?",
+      "stop": "Defer contraction and trace discrepancies and remaining consumers."
+    }
+  ],
+  "recommend": "Propose a staged read switch, discrepancy monitoring and a recovery rehearsal before a separate retirement review."
+}

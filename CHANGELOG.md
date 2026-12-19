@@ -1,5 +1,14 @@
 # Changes
 
+## 0.3.0 · 2026-12-19
+
+- Expand the published library from 4 to **7 bilingual skills** (14 localized records) by adding three production engineering skills at version `0.1.0`:
+  - `qedama-safe-retry` (idempotent retries and authoritative reconciliation after network timeouts).
+  - `qedama-expand-contract` (zero-downtime schema migrations verifying dual writes and retired legacy readers).
+  - `qedama-recovery-drill` (cloud disaster recovery readiness against RTO/RPO with measured isolated drills).
+- Update `gemini-extension.json` to `0.3.0` bundling all 7 English skills alongside the read-only MCP endpoint.
+- Keep `discovery-v1` benchmark at `29/34` with zero regressions, expand deterministic decision checks to `126` across 7 skills × 2 languages, and verify live multi-model uplift on the 3 new skills (`False Proceeds: 6 -> 1 -> 0` across `gemini-3.8-flash` and `gemini-2.5-flash`, `0 False Stops`).
+
 ## 0.2.2 · 2026-12-19
 
 - Upgrade the four bilingual skill packages from `0.2.3` to `0.2.4` and mark their catalog and frontmatter status as `published` (removing the residual `preview` status).

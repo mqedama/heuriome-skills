@@ -1,0 +1,31 @@
+{
+  "spec": "0.1.0",
+  "id": "qedama-safe-retry",
+  "version": "0.1.0",
+  "language": "en",
+  "authority": "advice-only",
+  "author": "Mohammed Qedama",
+  "source": {
+    "kind": "experience",
+    "uri": "https://qedama.com/en/blog/idempotency-keys-double-charges/",
+    "sha256": "f2b24143b5211ff078deddf6f86ee3624cdf43f2a4ee4c200d92c359bcd28976",
+    "scope": "original-body"
+  },
+  "context": "On a payment gateway launch night, timeouts hit and we added quick retry logic. By morning, customers reported double and triple charges because the first request had succeeded while only the reply was lost.",
+  "interpretation": "editorial-inference",
+  "tradeoff": "Protecting the customer from a duplicate effect comes before speed.",
+  "boundary": "Never execute a payment, call a live provider or replay production traffic. For an unknown outcome, ask for reconciliation against the executing authority using a pseudonymous reference. Never reuse a key for different inputs or rely on a local in-memory lock alone.",
+  "checks": [
+    {
+      "fact": "stillNeeded",
+      "question": "Has reconciliation established no completed or pending effect and a continuing need?",
+      "stop": "Use a recorded success, wait for pending work or stop if cancelled."
+    },
+    {
+      "fact": "sameIntent",
+      "question": "Are inputs identical and the original key covered by the provider’s active guarantee?",
+      "stop": "Block replay. Never reuse a key for a different intent or rely on a local lock alone."
+    }
+  ],
+  "recommend": "Propose a review plan that preserves the key, claims intent atomically and serves the saved result to concurrent callers."
+}
