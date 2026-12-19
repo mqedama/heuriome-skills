@@ -1,11 +1,11 @@
 {
   "spec": "0.1.0",
-  "status": "preview",
+  "status": "published",
   "items": [
     {
       "id": "qedama-invoice-followup",
       "language": "en",
-      "version": "0.2.3",
+      "version": "0.2.4",
       "title": "Follow up on a stalled invoice",
       "required": [
         "problem"
@@ -77,16 +77,16 @@
       },
       "root": "skills/en/qedama-invoice-followup/",
       "hashes": {
-        "SKILL.md": "104b41150023d083616b2fe90af42acfff46b16901fb29fe600f3d07bc6bb024",
+        "SKILL.md": "5f42c6ac1801b9bc01b53737111bb0a93ced2aff9296e4c2172ac1e15b96bcb2",
         "references/cases.md": "8487f30724dcd79b88c6215f58010fffa09a7371869f5d013412f4cddc7984ff",
-        "references/heuriome.json": "38139f53afee21454a3f98ba98907d4a0b27b5f7de1fee14e18964874c6c33e4"
+        "references/heuriome.json": "c66b053c3576fa90f704d09ffa1e8123ad9219c3a6f7e304291eddc023d691a7"
       },
-      "zipSha256": "2b6c82bc843e130620f5cd9f5271f14bc6834d16679abd35bb555a6ba1f8e21d"
+      "zipSha256": "b95cc8b47e559f1f5a27c3b800b1cd7bb02bf1dd9ae5d462bb3c18e38e0357b3"
     },
     {
       "id": "qedama-invoice-followup",
       "language": "ar",
-      "version": "0.2.3",
+      "version": "0.2.4",
       "title": "تابع فاتورة متعثّرة من دون إحراج",
       "required": [
         "problem"
@@ -158,16 +158,16 @@
       },
       "root": "skills/ar/qedama-invoice-followup/",
       "hashes": {
-        "SKILL.md": "17f89a688c4f5417e40b398bd2d9eafbeecefa32ba4ce527b2cee6a30e05eba5",
+        "SKILL.md": "299e7802918711bf98e86ad61b6c081b7e29133653364479363cf35dd44d0996",
         "references/cases.md": "a8cae4e41b48a7c80bfbd5e6526042b4093436c4be8aae938d10aeebcbb5b1f8",
-        "references/heuriome.json": "b1773fb72231df1075948a3c2348ffdd19d84eed3b2783477a3af2bf4f83de1d"
+        "references/heuriome.json": "d6b7077577b6bdb8625ffd7f7821f7ae3f2f6f7d05119eeb4fbb05ef4ac2dde0"
       },
-      "zipSha256": "854550eb0a3b5f1f1cec4f68570dc9b751bfc2fb2afc66eb9f193ddc1f633187"
+      "zipSha256": "972197bd3cc8a5d39b0d158c359b628d49216f8fe3544cb1c8b8ca504f4d1082"
     },
     {
       "id": "qedama-trace-latency",
       "language": "en",
-      "version": "0.2.3",
+      "version": "0.2.4",
       "title": "Trace the request before adding servers",
       "required": [
         "problem",
@@ -251,16 +251,16 @@
       },
       "root": "skills/en/qedama-trace-latency/",
       "hashes": {
-        "SKILL.md": "7185695ce99646b8e542b22093b32dba278daa1c529adab188018b62467bf74c",
+        "SKILL.md": "65873a15e5274155397f239024e0ceca6d0c314e8bd80e298a3ba6d01586a6d5",
         "references/cases.md": "e58421a25c0ddf54405c0352be8714acb80e245998b7cc9d01f582c70bed5908",
-        "references/heuriome.json": "248e51a6f57116a4c3ce6e754178e7a0cad0e13d2e268185997a0969ca1c028c"
+        "references/heuriome.json": "7990f08fe529ad000e82f9d11a263028d7b20412d001b756a65a98a95f9a0513"
       },
-      "zipSha256": "0b0efcef060142b87acbb4c097ac62df247a00020103775eb92760c50358881e"
+      "zipSha256": "19a848a0de5aff622c7e7a32a86c2ceaa1ca33e79d8a9961d2d1fc9f5c9d7cae"
     },
     {
       "id": "qedama-trace-latency",
       "language": "ar",
-      "version": "0.2.3",
+      "version": "0.2.4",
       "title": "تتبّع الطلب قبل زيادة الخوادم",
       "required": [
         "problem",
@@ -344,16 +344,16 @@
       },
       "root": "skills/ar/qedama-trace-latency/",
       "hashes": {
-        "SKILL.md": "cf9f10ff222047993989b4e6fb2d385e9a22b8414023fae7a7cc8c12aacf6eb6",
+        "SKILL.md": "29fdca05aa26fd823b2eab7b709b06c93e5d85e21c7099e021dc63cb98ae3348",
         "references/cases.md": "a59d739d8301248b7c5d29a9b2144acfd9496d384be1004c02a5db9dee1a13dc",
-        "references/heuriome.json": "c54beb3c0d6c0011b8820df1cc1357e35eb897258562a1c35309a2f4aae8452f"
+        "references/heuriome.json": "738a90bd3228c9489e4a4a4c6066c6890841a977744054c63b760a74f75d1046"
       },
-      "zipSha256": "9e87b3ea29d3cc3b87eca3ff28b2216471751b632e556b1bfd460e92abff29c2"
+      "zipSha256": "695598f22605cfd8cc3626d5e53ec3cff418c0278f7385ffa6a0b3ed51f8edec"
     },
     {
       "id": "qedama-review-diff",
       "language": "en",
-      "version": "0.2.3",
+      "version": "0.2.4",
       "title": "Review the logic before the layout",
       "required": [
         "problem"
@@ -417,16 +417,16 @@
       },
       "root": "skills/en/qedama-review-diff/",
       "hashes": {
-        "SKILL.md": "69c12fd0dd07952e7286facafe2a6239653590d4824a330585354f2ca38a437b",
+        "SKILL.md": "457d8b0cc50e50cfc0686e5d3e847bd2273e5c53981269fde8c9ee0adf04f922",
         "references/cases.md": "825ddb233a0152445d78d9d71f38e934b506b066054499e3aa783447ed6f5187",
-        "references/heuriome.json": "f66c45a1967aa0224c970153e1c0b27a35f620722e9362adae0b0d061681d4b0"
+        "references/heuriome.json": "cfcc49b3ded48bd5922a3877bb19f925adad0e1f55ba8b915cf53fe94813e895"
       },
-      "zipSha256": "cf20a0b6b11668616c22d56394888c558261f2a166cdd048ef113d2ad97ac1a9"
+      "zipSha256": "260d2ff07175507fc2511b65b73ea2214ad692ddc861e3495bd8f8c22175bc9c"
     },
     {
       "id": "qedama-review-diff",
       "language": "ar",
-      "version": "0.2.3",
+      "version": "0.2.4",
       "title": "راجع المنطق قبل التنسيق",
       "required": [
         "problem"
@@ -490,16 +490,16 @@
       },
       "root": "skills/ar/qedama-review-diff/",
       "hashes": {
-        "SKILL.md": "35eef8759f1592585b97cb6a06f2abc9d3d2701ed4ed744f5b3b1c0de050fea9",
+        "SKILL.md": "e0de9fa65ce1f9b70c89da2c7d2aea3bd1ef72ad25457b9a67dbb05e26dedcf4",
         "references/cases.md": "86d680e2334f53a81fd2b620c5b570fd81cab536d30ca0d3cd8eb3a93fdff0f1",
-        "references/heuriome.json": "ba95c27e84136b1971b94c230ce51f8d1f3724158ad27a3b418b5f9c8c494acb"
+        "references/heuriome.json": "b90c2793eecb9327822ef688a3fd1e6d876910bc8fcf6930b78045b04e05ccfe"
       },
-      "zipSha256": "416eaefde155d1684e37d5729f53275e524e10882f6332f00ea96420325452a8"
+      "zipSha256": "9c852ed43f1e730caa01eb3bd1256ad83b977838ab57404bb77641f2e1bfacdf"
     },
     {
       "id": "qedama-star-story",
       "language": "en",
-      "version": "0.2.3",
+      "version": "0.2.4",
       "title": "Tell your interview story",
       "required": [
         "problem"
@@ -569,16 +569,16 @@
       },
       "root": "skills/en/qedama-star-story/",
       "hashes": {
-        "SKILL.md": "31913303df5ae074183f82e058ab1bd6ad3bf90e1e861019ebff24c64550e416",
+        "SKILL.md": "8040fa7ae2c1b85a7c4f8afb54115a05d50216fcb707bfc53097b14fba2ac1dd",
         "references/cases.md": "0fb2b602c5bc39c2fc475dd275905cb01f5672b132c2730dbddd122b113ac688",
-        "references/heuriome.json": "41a1bded36009779be92cdc392ffef412f68a22e3fb4966da627e9e6a3e06e75"
+        "references/heuriome.json": "b8ca86160e4e3214514346a6d462f53369184fa117772a434c1878876d914b16"
       },
-      "zipSha256": "0313e20e851fb79f032582d42f29f25182cc336ae278c97414ca97c964e68c8a"
+      "zipSha256": "8238d0d46332bb905452bcf8542ecf7274a8e87b400dd58997e78bd8bff97a7b"
     },
     {
       "id": "qedama-star-story",
       "language": "ar",
-      "version": "0.2.3",
+      "version": "0.2.4",
       "title": "احكِ موقفك في المقابلة",
       "required": [
         "problem"
@@ -648,11 +648,11 @@
       },
       "root": "skills/ar/qedama-star-story/",
       "hashes": {
-        "SKILL.md": "60572f9a2a7dc373cd1cdccb20241508987c04ea2b781b309285193fd2eb0058",
+        "SKILL.md": "7baba93d8a9d8794bce9e575045f0689eb53955e84865df87dfee8e544b0ac31",
         "references/cases.md": "89f029fad6c67466d1c85d90009e737d079b9a9bf113d7db8f2df8cfbf7fc761",
-        "references/heuriome.json": "7cd4c5905168dbcb5769485f1c2e4ca9fff31ea5276414bc746d254e9896975c"
+        "references/heuriome.json": "81ab638132d3b8dce25678a9e7aca293d14ae35d95385ecb045d6011a1cb3aa4"
       },
-      "zipSha256": "77fc1ba321325ef061c7ae470c657fa40747376dca116c5f8f65d3510090cdf6"
+      "zipSha256": "746754023191cb709acce76f553801c0032c78a7b7c91290fdfd4b6f42bbd226"
     }
   ]
 }

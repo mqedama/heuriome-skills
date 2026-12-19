@@ -1,5 +1,10 @@
 # Changes
 
+## 0.2.2 · 2026-12-19
+
+- Upgrade the four bilingual skill packages from `0.2.3` to `0.2.4` and mark their catalog and frontmatter status as `published` (removing the residual `preview` status).
+- Keep decision record format `0.1.0`, matcher logic and `discovery-v1` benchmark cases unchanged.
+
 ## 0.2.1 · 2026-12-19
 
 - Add `gemini-extension.json` bundling the read-only remote MCP server and English Agent Skills for Gemini CLI.
