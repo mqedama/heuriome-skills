@@ -33,4 +33,55 @@ opencode mcp add heuriome --url https://qedama.com/mcp
 
 Check the server list and run the read-only example in the README. In our isolated tests Claude Code and OpenCode used server/discover. Gemini CLI and Codex used legacy initialization. OpenCode connected through the v2 runtime API, but the saved configuration did not appear in the isolated CLI list. We did not test hosted chat apps.
 
+### Cursor and VS Code
+
+Add a Streamable HTTP entry in `.cursor/mcp.json` (Cursor) or `.vscode/mcp.json` (VS Code):
+
+```json
+{
+  "servers": {
+    "heuriome": {
+      "type": "http",
+      "url": "https://qedama.com/mcp"
+    }
+  }
+}
+```
+
+*(In Cursor `.cursor/mcp.json`, use `"mcpServers"` as the top-level key with `"url": "https://qedama.com/mcp"`.)*
+
+### Gemini CLI Extension (MCP + Progressive Agent Skills)
+
+This repository includes `gemini-extension.json`, bundling the remote read-only MCP endpoint together with the English Agent Skills under `skills/en/`. Preview locally from a cloned copy with:
+
+```sh
+gemini extensions link .
+```
+
+### Gemini Interactions API & Google ADK (Programmatic Examples)
+
+These snippets follow the official Google Gemini API Interactions and ADK `McpToolset` interfaces and require independent runtime testing in your environment before production use:
+
+```javascript
+// JavaScript (@google/genai) — Remote MCP over Streamable HTTP
+import { GoogleGenAI } from '@google/genai'
+const client = new GoogleGenAI({})
+const interaction = await client.interactions.create({
+  model: 'gemini-4-hydrogen',
+  input: 'Use Heuriome to find a skill for following up on a stalled invoice payment without sending a message.',
+  tools: [{ type: 'mcp_server', name: 'heuriome', url: 'https://qedama.com/mcp' }]
+})
+```
+
+```python
+# Python (google-adk[mcp]) — Connect an LlmAgent to Heuriome MCP
+from google.adk.agents import LlmAgent
+from google.adk.tools.mcp_tool.mcp_toolset import McpToolset
+from google.adk.tools.mcp_tool.mcp_session_manager import StreamableHTTPConnectionParams
+
+heuriome_tools = McpToolset(
+    connection_params=StreamableHTTPConnectionParams(url="https://qedama.com/mcp")
+)
+```
+
 If a payment may already have gone through, ask the agent to explain what evidence would change its advice. The service cannot inspect transactions, charge a customer or send a message.

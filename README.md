@@ -8,7 +8,24 @@ I’m Mohammed Qedama. These skills grew out of writing about my work and the ch
 
 Use [Heuriome on the official MCP Registry](https://registry.modelcontextprotocol.io/?q=com.qedama%2Fheuriome) or add `https://qedama.com/mcp` as a Streamable HTTP server. The public service offers read-only guidance in English and Arabic. It needs no key. Keep personal details, client names and private code out of requests.
 
-With Node.js 22 or later, run `node mcp-check.mjs` to discover the service and verify the four tools. Add `--example` to read a public invoice follow-up skill, fetch its source and check its revision. Both commands contact qedama.com. The offline tests and benchmarks remain independent.
+```sh
+# Claude Code
+claude mcp add --transport http heuriome https://qedama.com/mcp
+
+# Gemini CLI (MCP server, or install this repo as a bundled Gemini CLI Extension)
+gemini mcp add --transport http heuriome https://qedama.com/mcp
+# gemini extensions link .   (local preview of gemini-extension.json)
+
+# OpenAI Codex CLI
+codex mcp add heuriome --url https://qedama.com/mcp
+
+# OpenCode
+opencode mcp add heuriome --url https://qedama.com/mcp
+```
+
+For **Cursor**, **VS Code**, **Gemini Interactions API** and **Google ADK**, see [INTEGRATIONS.md](INTEGRATIONS.md).
+
+With Node.js 22 or later, run `node mcp-check.mjs` to discover the service and verify the read-only tools. Add `--example` to read a public invoice follow-up skill, fetch its source and check its revision. Both commands contact qedama.com. The offline tests and benchmarks remain independent.
 
 - Use `discover_skill` with a short anonymized goal. Ask for clarification when several skills fit.
 - Use `read_skill` for the procedure and its limits, then `read_source` to check the original account.
@@ -45,6 +62,6 @@ node ../heuriome/cli.mjs skills/en/qedama-invoice-followup/references/heuriome.j
 
 Expect stop. This example supplies no original source bytes, so sourceChecked is false. The skill only drafts guidance. It cannot send a message, issue an invoice or authorize a charge.
 
-Collection 0.1.0 · Four skills at 0.2.3 · Draft record format 0.1.0
+Collection 0.2.1 · Four skills at 0.2.3 · Draft record format 0.1.0
 
 [Platform guide](INTEGRATIONS.md) · [Benchmark](BENCHMARK.md) · [Changes](CHANGELOG.md) · [Contribute](CONTRIBUTING.md) · [Licensing and attribution](LICENSING.md)

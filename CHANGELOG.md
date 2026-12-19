@@ -1,5 +1,12 @@
 # Changes
 
+## 0.2.1 · 2026-12-19
+
+- Add `gemini-extension.json` bundling the read-only remote MCP server and English Agent Skills for Gemini CLI.
+- Add copy-paste MCP setup commands in `README.md` and Cursor, VS Code, Gemini Interactions API and Google ADK examples in `INTEGRATIONS.md`.
+- Relax `mcp-check.mjs` to verify core read-only tools are present without breaking on future additive read-only tools.
+- Keep decision record format 0.1.0, skill content 0.2.3 and `discovery-v1` benchmark cases unchanged.
+
 ## 0.2.0 · 2026-12-18
 
 - Add an opt-in Node.js client for MCP discovery and a fixed read-only example.
