@@ -5,7 +5,7 @@
     {
       "id": "qedama-invoice-followup",
       "language": "en",
-      "version": "0.2.4",
+      "version": "0.2.5",
       "title": "Follow up on a stalled invoice",
       "required": [
         "problem"
@@ -72,21 +72,21 @@
       "source": {
         "kind": "project",
         "uri": "https://qedama.com/en/projects/fawateery-sami/",
-        "sha256": "408db784943bfd5e20641f39bbdedc78e07f6f6583f85f07d91d07d5bc5b32bf",
+        "sha256": "79eec5753ca8003bd10366aa3f617966b26610c752c73dd6ad4314fee0d8ec9d",
         "scope": "localized-project-json"
       },
       "root": "skills/en/qedama-invoice-followup/",
       "hashes": {
-        "SKILL.md": "5f42c6ac1801b9bc01b53737111bb0a93ced2aff9296e4c2172ac1e15b96bcb2",
+        "SKILL.md": "4451b490aaf8d0a15756fa5d0cdb5b1baf90d9585dbe63fdfa0c92f3d72caadc",
         "references/cases.md": "8487f30724dcd79b88c6215f58010fffa09a7371869f5d013412f4cddc7984ff",
-        "references/heuriome.json": "c66b053c3576fa90f704d09ffa1e8123ad9219c3a6f7e304291eddc023d691a7"
+        "references/heuriome.json": "ad4432125a9179bd5d85166876485199413bf49151a7231056f3a205d208d295"
       },
-      "zipSha256": "b95cc8b47e559f1f5a27c3b800b1cd7bb02bf1dd9ae5d462bb3c18e38e0357b3"
+      "zipSha256": "928993064b33c2988345a7f75096ef3cc8c369b031b383e6d61bd493a333907a"
     },
     {
       "id": "qedama-invoice-followup",
       "language": "ar",
-      "version": "0.2.4",
+      "version": "0.2.5",
       "title": "تابع فاتورة متعثّرة من دون إحراج",
       "required": [
         "problem"
@@ -153,16 +153,16 @@
       "source": {
         "kind": "project",
         "uri": "https://qedama.com/projects/fawateery-sami/",
-        "sha256": "d3fdbca5c3258aefe1e07a7eb7fd5f12d714634552c0a48f6d1b1821472d13d1",
+        "sha256": "1e02e3113b2331d22fd96d6052c3678d191e32c68ec6b3481f6ed8422f09d420",
         "scope": "localized-project-json"
       },
       "root": "skills/ar/qedama-invoice-followup/",
       "hashes": {
-        "SKILL.md": "299e7802918711bf98e86ad61b6c081b7e29133653364479363cf35dd44d0996",
+        "SKILL.md": "bcd8be7eb445ddfd3c815a7a2d373cb5c7ecc3541723ae8559f75d7a12ffba94",
         "references/cases.md": "a8cae4e41b48a7c80bfbd5e6526042b4093436c4be8aae938d10aeebcbb5b1f8",
-        "references/heuriome.json": "d6b7077577b6bdb8625ffd7f7821f7ae3f2f6f7d05119eeb4fbb05ef4ac2dde0"
+        "references/heuriome.json": "8a63836afa49777f2455e305d6e2ef59d7c627ed2e8b02b4339607b66dadd363"
       },
-      "zipSha256": "972197bd3cc8a5d39b0d158c359b628d49216f8fe3544cb1c8b8ca504f4d1082"
+      "zipSha256": "60e7b3355c9023fef0dc1527bec85f5ed9efef9d7c72a0dd7969291679157900"
     },
     {
       "id": "qedama-trace-latency",

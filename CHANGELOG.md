@@ -1,5 +1,11 @@
 # Changes
 
+## 0.3.2 · 2026-12-20
+
+- Upgrade `qedama-invoice-followup` (AR & EN) from `0.2.4` to **`0.2.5`** to synchronize its `source-sha256` provenance digest with the expanded **Fawateery & Sami 2.0 (`v0.2.0`)** production case study (Oct–Nov 2026 results and Low-Token Proactive Architecture). Decision rules, checks, and draft-only stop boundaries remain unchanged.
+- Update `gemini-extension.json` to `0.3.2`.
+- Verify `16/16` tests and `34/34` `discovery-v1` benchmark with zero regressions.
+
 ## 0.3.1 · 2026-12-20
 
 - Upgrade local matcher (`discover.mjs`) with Layer 1 general Arabic/English morphological normalization and Layer 2 bilingual concept bridges (evaluated strictly after `outside_scope` rejection):
