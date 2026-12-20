@@ -1,5 +1,14 @@
 # Changes
 
+## 0.3.1 · 2026-12-20
+
+- Upgrade local matcher (`discover.mjs`) with Layer 1 general Arabic/English morphological normalization and Layer 2 bilingual concept bridges (evaluated strictly after `outside_scope` rejection):
+  - `discovery-v1` rises from `29/34` to **`34/34`** (`17/17` AR, `17/17` EN, `0` failures).
+  - Independent `discovery-v2-holdout` rises to **`60/60`** (`0` False Stops, `0` False Proceeds).
+  - New unseen 7-skill evaluation (`discovery-v3-7skills`) scores **`29/30`** (`0` False Stops, `0` False Proceeds).
+- Publish the first external community contributor pack (`community/omar-qedama/`): three `spec 0.2.0` engineering judgment records authored by **Omar Qedama (عمر قدامة)** (`db-migration-read-only-window`, `arch-microservices-boundary-check`, `legacy-rewrite-parity-gate`), verified by SHA-256 and canonical `Ed25519` signatures (`omar-qedama.pub.pem`).
+- Update `gemini-extension.json` to `0.3.1`.
+
 ## 0.3.0 · 2026-12-19
 
 - Expand the published library from 4 to **7 bilingual skills** (14 localized records) by adding three production engineering skills at version `0.1.0`:

@@ -1,0 +1,95 @@
+{
+  "spec": "0.2.0",
+  "id": "arch-microservices-boundary-check",
+  "version": "0.2.0",
+  "language": "ar",
+  "authority": "advice-only",
+  "author": "عمر قدامة",
+  "source": {
+    "uri": "https://github.com/mqedama/heuriome-skills/blob/main/community/omar-qedama/sources/arch-microservices-boundary-check.ar.txt",
+    "kind": "experience",
+    "sha256": "5009ce127590e70ecd24901895add00f5e743d572ba19618627d3e32b4e3e2a9",
+    "scope": "utf8-text"
+  },
+  "context": "فريق هندسي يشتكي من بطء التطوير وتشابك الكود في نظام أحادي (Monolith)، أو يبدأ مشروعاً جديداً، ويطلب تصميم معمارية Microservices منذ البداية بحجة «قابلية التوسّع».",
+  "interpretation": "editorial-inference",
+  "tradeoff": "تنظيم حدود الوحدات داخل Modular Monolith مقدّم على نقل التشابك إلى الشبكة عبر تفكيك مبكر.",
+  "boundary": "المشورة للمراجعة المعمارية فقط ولا تجيز تفكيكاً تلقائياً. تفكيك نظام متشابك ينتج Distributed Monolith أسوأ من الأصل. انسب التجربة لصاحبها عمر قدامة.",
+  "pivotQuestion": "هل المشكلة الفعلية هي اختناق تنظيمي (فرق متعددة مستقلة تتعطل عند النشر المشترك)، أم أنها مجرد فوضى وحدات داخلية أو استعلامات بطيئة يمكن حلها داخل نفس النظام؟",
+  "clarificationVariables": [
+    "عدد المطورين والفرق المستقلة التي تنشر كوداً بالتوازي.",
+    "نضج البنية التحتية الحالية (Distributed Tracing، إدارة عقود API، أتمتة نشر مستقلة).",
+    "هل هناك جزء محدد له متطلبات عزل أو عتاد مختلفة جذرياً عن بقية النظام؟"
+  ],
+  "scar": {
+    "mistakeOrTension": "فصل الخدمات مبكراً لتجنّب «الدين التقني المستقبلي».",
+    "costPaid": "تحوّل تتبع الأخطاء البسيطة إلى كابوس عبر الشبكة وتضاعف وقت تسليم الميزات بسبب تزامن الإصدارات.",
+    "whoBoreTheCost": "فريق التطوير وسرعة تسليم المنتج.",
+    "origin": "author"
+  },
+  "applicability": {
+    "appliesWhen": [
+      "مقترح تفكيك نظام أحادي متشابك أو بدء مشروع جديد بمعمارية Microservices كاملة."
+    ],
+    "doesNotApplyWhen": [
+      "وحدة واحدة ذات طبيعة استثنائية (امتثال PCI-DSS، خوادم GPU للذكاء الاصطناعي/الفيديو، أو Webhooks عالية الكثافة) حيث تُفصل تلك الوحدة وحدها."
+    ],
+    "counterexamples": [
+      "فصل بوابة دفع خاضعة لـ PCI-DSS أو خدمة GPU أو نقطة Webhooks عالية الكثافة وحدها مع إبقاء الباقي أحادياً."
+    ]
+  },
+  "falsifiers": [
+    "وجود اختناق تنظيمي مقاس لفرق مستقلة متعددة (> 10–15 مطوراً) مع حدود وحدات واضحة وبنية تتبع ونشر مستقل ناضجة.",
+    "وجود متطلب عزل/عتاد استثنائي لوحدة واحدة محددة."
+  ],
+  "valueTensions": [
+    {
+      "prefer": "بساطة التتبع وتماسك الحدود داخل Modular Monolith",
+      "over": "تفكيك مبكر بدافع قابلية التوسع النظرية",
+      "boundary": "لا يُفصل نظام متشابك قبل إثبات حدود الوحدات داخله."
+    }
+  ],
+  "lineage": {
+    "recordedAt": "2026-12-18",
+    "experiencedAt": null,
+    "publishedAt": null,
+    "priorBelief": "فصل الخدمات مبكراً لتجنّب الدين التقني المستقبلي.",
+    "changeReason": "تضاعف وقت تسليم الميزات وتحوّل تتبع الأخطاء إلى كابوس عبر الشبكة فأثبت أن نقل التشابك من الذاكرة إلى الشبكة يضاعف تكلفته ولا يحلّه.",
+    "conflictStatus": "none"
+  },
+  "guard": {
+    "mode": "hold_on_conflict",
+    "execution": false,
+    "modelTextCanOverride": false,
+    "rules": [
+      {
+        "code": "no_distributed_monolith",
+        "text": "توقّف عن اقتراح تفكيك كامل إلى Microservices إذا كان حجم الفريق أقل من 10 إلى 15 مطوراً أو لم ينجح الفريق في رسم حدود واضحة داخل النظام الأحادي."
+      }
+    ]
+  },
+  "checks": [
+    {
+      "fact": "clearModuleBoundaries",
+      "question": "هل نجح الفريق فعلاً في رسم حدود واضحة للوحدات والبيانات داخل النظام الأحادي؟",
+      "stop": "توقّف عن اقتراح تفكيك كامل إلى Microservices؛ أعد الهيكلة إلى Modular Monolith بحدود صارمة أولاً."
+    },
+    {
+      "fact": "teamOverTenOrOrgBottleneck",
+      "question": "هل يتجاوز الفريق 10 إلى 15 مطوراً مع اختناق تنظيمي حقيقي بين فرق مستقلة تتعطل عند النشر المشترك؟",
+      "stop": "توقّف عن التفكيك الكامل؛ إن وجدت وحدة استثنائية واحدة (PCI-DSS / GPU / Webhooks) افصلها وحدها وأبقِ الباقي أحادياً."
+    },
+    {
+      "fact": "distributedInfraMature",
+      "question": "هل تتوفر بنية ناضجة للتتبع الموزّع (Distributed Tracing) وإدارة عقود API وأتمتة النشر المستقل؟",
+      "stop": "أجّل الفصل حتى تستكمل البنية التحتية للمراقبة الموزعة وعقود API والنشر المستقل."
+    }
+  ],
+  "recommend": "ابدأ أو أعد الهيكلة إلى Modular Monolith بحدود صارمة بين الوحدات، ولا تفصل أي خدمة إلا عند وجود ضغط تنظيمي أو تشغيلي مُثبت بالأرقام.",
+  "signature": {
+    "algorithm": "ed25519",
+    "keyId": "omar-qedama-2026-ed25519",
+    "publicKeyUri": "https://raw.githubusercontent.com/mqedama/heuriome-skills/main/community/omar-qedama/omar-qedama.pub.pem",
+    "value": "9hUAJw3vYrN/fUH7SXf7SV38R34GPqdALwDKEgsIrxRmXcZwVi7sDPhOKoFFAftukZKslhXNvH6L84NAhkF7Cw=="
+  }
+}

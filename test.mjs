@@ -1,6 +1,6 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import {createHash} from 'node:crypto'
+import {createHash,verify as cryptoVerify} from 'node:crypto'
 import {readFileSync} from 'node:fs'
 import {spawnSync} from 'node:child_process'
 import {discover} from './discover.mjs'
@@ -35,4 +35,20 @@ test('discovery refuses actions and verifies the local file path',()=>{
  const result=spawnSync(process.execPath,['find.mjs','en','review a code diff'],{encoding:'utf8'})
  assert.equal(result.status,0)
  assert.equal(JSON.parse(result.stdout).results[0].id,'qedama-review-diff')
+})
+test('community contributor pack (Omar Qedama) verifies SHA-256 and Ed25519 signatures',()=>{
+ const canonicalize=v=>v===null||typeof v!=='object'?JSON.stringify(v):Array.isArray(v)?'['+v.map(canonicalize).join(',')+']':'{'+Object.keys(v).sort().map(k=>JSON.stringify(k)+':'+canonicalize(v[k])).join(',')+'}'
+ const pub=readFileSync('community/omar-qedama/omar-qedama.pub.pem','utf8')
+ for(const id of ['db-migration-read-only-window','arch-microservices-boundary-check','legacy-rewrite-parity-gate']){
+  const rec=JSON.parse(readFileSync(`community/omar-qedama/records/${id}.ar.json`,'utf8'))
+  const src=readFileSync(`community/omar-qedama/sources/${id}.ar.txt`)
+  assert.equal(rec.spec,'0.2.0')
+  assert.equal(rec.author,'عمر قدامة')
+  assert.equal(rec.authority,'advice-only')
+  assert.equal(createHash('sha256').update(src).digest('hex'),rec.source.sha256)
+  const {signature,...unsigned}=rec
+  assert.equal(signature.algorithm,'ed25519')
+  const payload=Buffer.from('heuriome-record-v0.2.0\n'+canonicalize(unsigned),'utf8')
+  assert.equal(cryptoVerify(null,payload,pub,Buffer.from(signature.value,'base64')),true,'Ed25519 signature valid for '+id)
+ }
 })

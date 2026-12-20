@@ -65,6 +65,6 @@ node ../heuriome/cli.mjs skills/en/qedama-invoice-followup/references/heuriome.j
 
 Expect stop. This example supplies no original source bytes, so sourceChecked is false. The skill only drafts guidance. It cannot send a message, issue an invoice or authorize a charge.
 
-Collection 0.3.0 · Seven bilingual skills (4 at 0.2.4, 3 at 0.1.0) · Record format 0.1.0
+Collection 0.3.1 · Seven bilingual skills (4 at 0.2.4, 3 at 0.1.0) · First Ed25519-signed community pack ([Omar Qedama](community/omar-qedama/README.md)) · Record formats 0.1.0 & 0.2.0
 
 [Platform guide](INTEGRATIONS.md) · [Benchmark](BENCHMARK.md) · [Changes](CHANGELOG.md) · [Contribute](CONTRIBUTING.md) · [Licensing and attribution](LICENSING.md)

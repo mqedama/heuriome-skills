@@ -1,6 +1,6 @@
 {
   "name": "heuriome-skills",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Traceable human engineering judgment and 7 bilingual read-only Agent Skills from Mohammed Qedama via Heuriome MCP.",
   "skills": [
     "skills/en/qedama-invoice-followup",
