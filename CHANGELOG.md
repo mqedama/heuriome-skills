@@ -1,5 +1,9 @@
 # Changes
 
+## 0.4.0 · 2026-12-20
+
+- Add opt-in topic search, clearer bilingual disambiguation and explicit labels for related material. Keep goal matching as the default. Fail the discovery regression suite on any miss and distinguish historical results from current checks.
+
 ## 0.3.3 · 2026-12-20
 
 - Refresh the Arabic and English invoice follow-up source digests in 0.2.6 after correcting the case study's percentage-point units. Decision checks and drafting boundaries remain unchanged.

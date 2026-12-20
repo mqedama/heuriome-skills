@@ -65,6 +65,10 @@ node ../heuriome/cli.mjs skills/en/qedama-invoice-followup/references/heuriome.j
 
 Expect stop. This example supplies no original source bytes, so sourceChecked is false. The skill only drafts guidance. It cannot send a message, issue an invoice or authorize a charge.
 
-Collection 0.3.1 · Seven bilingual skills (4 at 0.2.4, 3 at 0.1.0) · First Ed25519-signed community pack ([Omar Qedama](community/omar-qedama/README.md)) · Record formats 0.1.0 & 0.2.0
+[Collection releases](https://github.com/mqedama/heuriome-skills/releases) · [Skill versions and source digests](catalog.json) · First Ed25519-signed community pack ([Omar Qedama](community/omar-qedama/README.md)) · Record formats 0.1.0 & 0.2.0
 
 [Platform guide](INTEGRATIONS.md) · [Benchmark](BENCHMARK.md) · [Changes](CHANGELOG.md) · [Contribute](CONTRIBUTING.md) · [Licensing and attribution](LICENSING.md)
+
+### Topic search
+
+Use `node find.mjs en --search "DR drill"` or `node find.mjs ar --search "مفتاح منع التكرار"`. The optional search mode returns candidates, not a decision. Confirm the goal first. A related item points to adjacent material only. The default CLI continues to match a stated goal. The [benchmark](BENCHMARK.md) separates regression checks from historical results.

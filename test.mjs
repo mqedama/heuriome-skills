@@ -52,3 +52,18 @@ test('community contributor pack (Omar Qedama) verifies SHA-256 and Ed25519 sign
   assert.equal(cryptoVerify(null,payload,pub,Buffer.from(signature.value,'base64')),true,'Ed25519 signature valid for '+id)
  }
 })
+test('topic search distinguishes adjacent material from a specialist result',()=>{
+ for(const [lang,query,expected,relevance] of [
+  ['en','DR drill','qedama-recovery-drill','topic'],
+  ['ar','مفتاح منع التكرار','qedama-safe-retry','topic'],
+  ['en','add an index to speed up query','qedama-trace-latency','related']
+ ]){
+  const run=spawnSync(process.execPath,['find.mjs',lang,'--search',query],{encoding:'utf8'})
+  assert.equal(run.status,0)
+  const answer=JSON.parse(run.stdout)
+  assert.equal(answer.status,'candidates')
+  assert.equal(answer.requiresGoalConfirmation,true)
+  assert.equal(answer.results[0].id,expected)
+  assert.equal(answer.results[0].relevance,relevance)
+ }
+})

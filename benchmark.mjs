@@ -21,5 +21,4 @@ for(const [index,lang] of ['ar','en'].entries()){
  metrics.elapsedMs=performance.now()-start
 }
 console.log(JSON.stringify(report,null,2))
-const knownMisses={ar:[3,9,12],en:[6,12]}
-if(cases.length!==17 || report.failures.some(f=>f.actual!=='no_match'||!knownMisses[f.language].includes(f.row))) process.exitCode=1
+if(cases.length!==17||report.failures.length)process.exitCode=1
