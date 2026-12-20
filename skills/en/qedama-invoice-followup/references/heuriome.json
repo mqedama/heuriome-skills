@@ -1,14 +1,14 @@
 {
   "spec": "0.1.0",
   "id": "qedama-invoice-followup",
-  "version": "0.2.5",
+  "version": "0.2.6",
   "language": "en",
   "authority": "advice-only",
   "author": "Mohammed Qedama",
   "source": {
     "kind": "project",
     "uri": "https://qedama.com/en/projects/fawateery-sami/",
-    "sha256": "79eec5753ca8003bd10366aa3f617966b26610c752c73dd6ad4314fee0d8ec9d",
+    "sha256": "68c969ae36138ed3d6228b0f84580ee568aa307e0a51e301346600ec457d74f4",
     "scope": "localized-project-json"
   },
   "context": "At Fawateery, a simple problem could take days of messages. Sami taught me to give the client a clear next step and the freelancer a clear stopping point.",

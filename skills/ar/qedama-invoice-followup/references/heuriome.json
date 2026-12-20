@@ -1,14 +1,14 @@
 {
   "spec": "0.1.0",
   "id": "qedama-invoice-followup",
-  "version": "0.2.5",
+  "version": "0.2.6",
   "language": "ar",
   "authority": "advice-only",
   "author": "أبو عمر",
   "source": {
     "kind": "project",
     "uri": "https://qedama.com/projects/fawateery-sami/",
-    "sha256": "1e02e3113b2331d22fd96d6052c3678d191e32c68ec6b3481f6ed8422f09d420",
+    "sha256": "28dfb1173cba6197b3e2e49deb2543ca7a6cdffa96113867c10dae3a4f4f19f8",
     "scope": "localized-project-json"
   },
   "context": "في فواتيري كانت مشكلة بسيطة تمرّ أحياناً بأيام من الرسائل. الدرس من سامي إن الزبون يحتاج يعرف الخطوة التالية، والمستقل يحتاج يعرف متى يتوقف عن المتابعة.",

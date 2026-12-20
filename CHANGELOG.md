@@ -1,5 +1,9 @@
 # Changes
 
+## 0.3.3 · 2026-12-20
+
+- Refresh the Arabic and English invoice follow-up source digests in 0.2.6 after correcting the case study's percentage-point units. Decision checks and drafting boundaries remain unchanged.
+
 ## 0.3.2 · 2026-12-20
 
 - Upgrade `qedama-invoice-followup` (AR & EN) from `0.2.4` to **`0.2.5`** to synchronize its `source-sha256` provenance digest with the expanded **Fawateery & Sami 2.0 (`v0.2.0`)** production case study (Oct–Nov 2026 results and Low-Token Proactive Architecture). Decision rules, checks, and draft-only stop boundaries remain unchanged.
